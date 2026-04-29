@@ -1,3 +1,5 @@
+> **Note:** This extension was written while exploring how the [Pi](https://github.com/badlogic/pi-mono) coding agent works. The code was written entirely by Pi and Kimi-K2.6. It comes with no warranties and is not reliably maintained — use it at your own risk.
+
 # pi-event-stream-logger
 
 A Pi coding-agent extension that logs every lifecycle event to a JSON Lines file with the ability to control logging at runtime.
