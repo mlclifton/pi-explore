@@ -56,3 +56,11 @@ Lines are plain JSON objects:
 ## License
 
 MIT
+
+## Session logs
+
+The `pi-ssn-log_*.html` files are saved Pi session replays captured while building this extension. They are complete, scrollable logs of every turn (including tool calls and responses) and can be opened in any browser:
+
+- `pi-ssn-log_document_pi_events.html` — Initial exploration session whose goal was simply to document how Pi works. This produced [`how_pi_works.md`](how_pi_works.md) and surfaced the basic lifecycle events that later became the basis for the extension.
+- `pi-ssn-log_eventext_initial.html` — First session dedicated to building the extension (`event-stream-logger.ts`). Pi scaffolded the extension, subscribed to agent events, and wrote the initial logger implementation.
+- `pi-ssn-log_add_commands.html` — Follow-up session to make the extension runtime-configurable. Added `/event-log-on`, `/event-log-off`, `/event-log-toggle`, `/event-log-inhibit`, `/event-log-allow`, and `/event-log-status` commands so users can control which events are captured without restarting the agent.
